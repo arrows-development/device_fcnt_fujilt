@@ -4,10 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/fcnt/fuji
+DEVICE_PATH := device/fcnt/fujilt
 
 # Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := fuji
+TARGET_BOOTLOADER_BOARD_NAME := fujilt
 
 # Fastboot
 TARGET_BOARD_FASTBOOT_INFO_FILE := $(DEVICE_PATH)/fastboot-info.txt
@@ -52,7 +52,7 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
 
 # Security patch level
-BOOT_SECURITY_PATCH := 2026-07-01
+BOOT_SECURITY_PATCH := 2026-06-01
 VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
 # SEPolicy
@@ -71,11 +71,14 @@ ODM_MANIFEST_SS_FILES := $(DEVICE_PATH)/sku/manifest_ss.xml
 ODM_MANIFEST_TSTS_FILES := $(DEVICE_PATH)/sku/manifest_tsts.xml
 
 # Verified Boot
-BOARD_AVB_ROLLBACK_INDEX := 5
-BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 5
+BOARD_AVB_ROLLBACK_INDEX := 0
+BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 0
+
+# VINTF
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/framework_compatibility_matrix.xml
 
 # Inherit from mt6897-common
 include device/motorola/mt6897-common/BoardConfigCommon.mk
 
 # Inherit the proprietary files
-include vendor/fcnt/fuji/BoardConfigVendor.mk
+include vendor/fcnt/fujilt/BoardConfigVendor.mk

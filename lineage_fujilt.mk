@@ -9,7 +9,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit from device makefile.
-$(call inherit-product, device/fcnt/fuji/device.mk)
+$(call inherit-product, device/fcnt/fujilt/device.mk)
 
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
@@ -20,15 +20,15 @@ TARGET_BOOT_ANIMATION_RES := 1080
 PROCESSOR_INFO := MediaTek Dimensity 8350 Extreme
 WITAQUA_MAINTAINER := kailua
 
-PRODUCT_NAME := lineage_fuji
-PRODUCT_DEVICE := fuji
+PRODUCT_NAME := lineage_fujilt
+PRODUCT_DEVICE := fujilt
 PRODUCT_MANUFACTURER := FCNT
 PRODUCT_BRAND := FCNT
-PRODUCT_MODEL := M08
+PRODUCT_MODEL := M10
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    DeviceName=fuji \
-    BuildDesc="M08-user 16 W1VHS36H.80-34-2-2-1-5 64c964-a8f54 release-keys MV-324" \
-    BuildFingerprint=FCNT/M08/fuji:16/W1VHS36H.80-34-2-2-1-5/64c964-a8f54:user/release-keys
+    DeviceName=fujilt \
+    BuildDesc="M10-user 16 W1WK36.0-113-10 d86417-d38e3b release-keys MW-515" \
+    BuildFingerprint=FCNT/M10/M10:16/W1WK36.0-113-10/d86417-d38e3b:user/release-keys

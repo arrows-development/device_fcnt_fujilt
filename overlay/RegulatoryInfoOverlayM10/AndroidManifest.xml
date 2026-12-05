@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="jp.project2by2.F51F.RegulatoryInfoOverlay">
+    package="jp.project2by2.M10.RegulatoryInfoOverlay">
     <overlay android:targetPackage="com.android.settings" android:isStatic="true" android:priority="999"
-             android:requiredSystemPropertyName="ro.boot.hardware.sku" android:requiredSystemPropertyValue="RA07504-101X" />
+             android:requiredSystemPropertyName="ro.boot.hardware.sku" android:requiredSystemPropertyValue="RA07508-105X" />
 </manifest>

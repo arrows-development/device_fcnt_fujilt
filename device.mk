@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/fcnt/fuji
+DEVICE_PATH := device/fcnt/fujilt
 
 # Dalvik
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -18,17 +18,9 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # FCNTParts
 -include packages/apps/FCNTParts/device.mk
 
-# Felica (docomo)
-PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/felica_docomo/,$(TARGET_COPY_OUT_PRODUCT)/etc/felica_docomo/)
-
-# FTS touchpanel fixup
-PRODUCT_PACKAGES += \
-    fts_hyst
-
 # Init
 PRODUCT_PACKAGES += \
-    init.fuji.sku.rc \
+    init.fujilt.sku.rc \
     init.mmi.overlay.rc
 
 # Keylayout
@@ -61,13 +53,13 @@ PRODUCT_COPY_FILES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    FrameworkOverlayFuji \
+    FrameworkOverlayFujilt \
     EuiccOverlay \
-    SecureElementOverlayFuji
+    SecureElementOverlayFujilt
 
 PRODUCT_PACKAGES += \
-    RegulatoryInfoOverlayM08 \
-    RegulatoryInfoOverlayF-51F
+    RegulatoryInfoOverlayM10 \
+    RegulatoryInfoOverlayF-51G
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/component-overrides-regulatory-info.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/component-overrides-regulatory-info.xml
@@ -83,10 +75,10 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Vibrator
 PRODUCT_PACKAGES += \
-    vendor.qti.hardware.vibrator.service.fuji
+    vendor.qti.hardware.vibrator.service.fujilt
 
 # Inherit from mt6897-common
 $(call inherit-product, device/motorola/mt6897-common/mt6897.mk)
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/fcnt/fuji/fuji-vendor.mk)
+$(call inherit-product, vendor/fcnt/fujilt/fujilt-vendor.mk)

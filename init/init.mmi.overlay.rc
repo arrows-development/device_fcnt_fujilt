@@ -114,8 +114,9 @@ on property:ro.bootmode=mot-factory
 
 on early-boot
     # Permission for Health Storage HAL
-    chown system system /sys/devices/platform/soc/112b0000.ufshci/manual_gc
-    chown system system /sys/devices/platform/soc/112b0000.ufshci/ufshid/trigger
+    chown system system /sys/devices/platform/soc/112b0000.ufshci/motohid/analysis_trigger
+    chown system system /sys/devices/platform/soc/112b0000.ufshci/motohid/defrag_trigger
+    chown system system /sys/devices/platform/soc/112b0000.ufshci/motohid/state
 
     # for ghost log capture
     chmod 0444 /dev/tp_tools
@@ -141,19 +142,19 @@ on early-boot
     chown system system /mnt/vendor/persist/ppg/ppg_ir_uncover.txt
     chmod 0660 /mnt/vendor/persist/ppg/ppg_ir_uncover.txt
 
-    write /mnt/vendor/persist/ppg/default_ppg_green_cover.txt  009A1D20
+    write /mnt/vendor/persist/ppg/default_ppg_green_cover.txt  0083E988
     chown system system /mnt/vendor/persist/ppg/default_ppg_green_cover.txt
     chmod 0660 /mnt/vendor/persist/ppg/default_ppg_green_cover.txt
 
-    write /mnt/vendor/persist/ppg/default_ppg_green_uncover.txt  00802C80
+    write /mnt/vendor/persist/ppg/default_ppg_green_uncover.txt  0080DC48
     chown system system /mnt/vendor/persist/ppg/default_ppg_green_uncover.txt
     chmod 0660 /mnt/vendor/persist/ppg/default_ppg_green_uncover.txt
 
-    write /mnt/vendor/persist/ppg/default_ppg_ir_cover.txt  00864700
+    write /mnt/vendor/persist/ppg/default_ppg_ir_cover.txt  00815178
     chown system system /mnt/vendor/persist/ppg/default_ppg_ir_cover.txt
     chmod 0660 /mnt/vendor/persist/ppg/default_ppg_ir_cover.txt
 
-    write /mnt/vendor/persist/ppg/default_ppg_ir_uncover.txt  00802C80
+    write /mnt/vendor/persist/ppg/default_ppg_ir_uncover.txt  00804008
     chown system system /mnt/vendor/persist/ppg/default_ppg_ir_uncover.txt
     chmod 0660 /mnt/vendor/persist/ppg/default_ppg_ir_uncover.txt
 
@@ -211,7 +212,7 @@ on boot
     chmod 0660 /sys/class/leds/vibrator/strength
 
 on boot && property:ro.bootmode=mot-factory
-    # Change ownership and permission for fuji charge pump factory testing
+    # Change ownership and permission for fujilt charge pump factory testing
     chown system system /sys/class/power_supply/cp-master/voltage_now
     chown system system /sys/class/power_supply/cp-master/device/force_chg_auto_enable
     chown system system /sys/class/power_supply/cp-slave/device/force_chg_auto_enable
@@ -241,7 +242,7 @@ on fs
 
 # camera eeprom calibration
 on property:sys.boot_completed=1
-    chmod 0644 /data/vendor/camera_dump/mot_imx896_eeprom.bin
+    chmod 0644 /data/vendor/camera_dump/mot_imx917_eeprom.bin
     chmod 0644 /data/vendor/camera_dump/mot_s5kjns_eeprom.bin
     chmod 0644 /data/vendor/camera_dump/mot_s5kjns_uw_eeprom.bin
     write /sys/block/sdc/queue/iosched/boost 1
@@ -249,18 +250,19 @@ on property:sys.boot_completed=1
 #charge_only_mode
 service factory.charge_only_mode /vendor/bin/charge_only_mode
     user root
-    group graphics system input
+    group graphics system input log
     disabled
 
-on charger && property:ro.vendor.build.motfactory=1
+on charger && property:ro.debuggable=1
     start factory.charge_only_mode
+    chown root system /sys/class/leds/lcd-backlight/brightness
 
 service vendor.charge_only_mode /vendor/bin/charge_only_mode
     user system
     group graphics system input
     disabled
 
-on charger && property:ro.vendor.build.motfactory=""
+on charger && property:ro.debuggable=0
     start vendor.charge_only_mode
 
 on charger && property:ro.build.type=userdebug

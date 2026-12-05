@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "RegulatoryInfoOverlayF-51F",
+    name: "RegulatoryInfoOverlayM10",
     vendor: true,
 }

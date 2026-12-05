@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from arrows Alpha M08 (16 W1VHS36H.80-34-2-2-1-5 64c964-a8f54).
+## are from arrows Alpha M10 (16 W1WK36.0-113-10 d86417-d38e3b).
 ## variant: RETJP
 
 # Audio
@@ -9,11 +9,8 @@ vendor/bin/smartpa_nvtest
 vendor/etc/apdb/APDB_MT6897___W2517
 vendor/etc/apdb/APDB_MT6897___W2517_ENUM
 vendor/etc/smartpa_param/tfa98xx_music.bin
-vendor/etc/smartpa_param/tfa98xx_music_m.bin
 vendor/etc/smartpa_param/tfa98xx_ringtone.bin
-vendor/etc/smartpa_param/tfa98xx_ringtone_m.bin
 vendor/etc/smartpa_param/tfa98xx_voice.bin
-vendor/etc/smartpa_param/tfa98xx_voice_m.bin
 
 # Audio (configs)
 vendor/etc/aualgo/ainr_tfv2.dat
@@ -558,12 +555,12 @@ vendor/lib64/mt6897/libDBAccessor_ISP.so;SYMLINK=vendor/lib64/libDBAccessor_ISP.
 vendor/lib64/mt6897/libMtkMediaController.so;SYMLINK=vendor/lib64/libMtkMediaController.so
 vendor/lib64/mt6897/libMtkMediaController_SAL.so;SYMLINK=vendor/lib64/libMtkMediaController_SAL.so
 vendor/lib64/mt6897/libSonyIMX519PdafWrapper.so;SYMLINK=vendor/lib64/libSonyIMX519PdafWrapper.so
-vendor/lib64/mt6897/mot_fuji_imx896_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_fuji_imx896_mipi_raw_IdxMgr.so
-vendor/lib64/mt6897/mot_fuji_imx896_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_fuji_imx896_mipi_raw_tuning.so
-vendor/lib64/mt6897/mot_fuji_s5kjns_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_fuji_s5kjns_mipi_raw_IdxMgr.so
-vendor/lib64/mt6897/mot_fuji_s5kjns_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_fuji_s5kjns_mipi_raw_tuning.so
-vendor/lib64/mt6897/mot_fuji_s5kjns_uw_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_fuji_s5kjns_uw_mipi_raw_IdxMgr.so
-vendor/lib64/mt6897/mot_fuji_s5kjns_uw_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_fuji_s5kjns_uw_mipi_raw_tuning.so
+vendor/lib64/mt6897/mot_fujilt_imx917_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_fujilt_imx917_mipi_raw_IdxMgr.so
+vendor/lib64/mt6897/mot_fujilt_imx917_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_fujilt_imx917_mipi_raw_tuning.so
+vendor/lib64/mt6897/mot_fujilt_s5kjns_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_fujilt_s5kjns_mipi_raw_IdxMgr.so
+vendor/lib64/mt6897/mot_fujilt_s5kjns_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_fujilt_s5kjns_mipi_raw_tuning.so
+vendor/lib64/mt6897/mot_fujilt_s5kjns_uw_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_fujilt_s5kjns_uw_mipi_raw_IdxMgr.so
+vendor/lib64/mt6897/mot_fujilt_s5kjns_uw_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_fujilt_s5kjns_uw_mipi_raw_tuning.so
 vendor/lib64/mt6897/mtk000_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mtk000_mipi_raw_IdxMgr.so
 vendor/lib64/mt6897/mtk000_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mtk000_mipi_raw_tuning.so
 vendor/lib64/lib3a.ae.pipe.so
@@ -596,7 +593,6 @@ vendor/lib64/libmotoispaidlclient.so
 vendor/lib64/libmpbase.so
 vendor/lib64/libmtkcam.plugin.3rd_bst_hdr.so
 vendor/lib64/libmtkcam.plugin.dc.so
-vendor/lib64/libmtkcam.plugin.pictrace.so
 vendor/lib64/libmtkcam_3rdparty.arc.sateis.core.so
 vendor/lib64/libmtkcam_3rdparty.arc.sateis.custom.so
 vendor/lib64/libmtkcam_3rdparty.arc.sateis.so
@@ -639,15 +635,14 @@ vendor/etc/arc_uw_dc_calibration.bin
 vendor/etc/arcsoft_calibration_u_dc.bin
 vendor/lib64/libarc.ion.so
 vendor/lib64/libarcsoft_faceid.so
-vendor/lib64/libarcsoft_pic_trace.so
 vendor/lib64/libarcsoft_portrait_distortion_correction.so
-vendor/lib64/libarcsoft_stellartrack.so
-vendor/lib64/libarcsoft_tfs_hdr.so
-vendor/lib64/libarcsoft_tfs_motioncapture.so
-vendor/lib64/libarcsoft_tfs_portrait_hdr.so
-vendor/lib64/libarcsoft_tfs_portrait_sn.so
-vendor/lib64/libarcsoft_tfs_sn.so
-vendor/lib64/libarcsoft_tfs_sr.so
+vendor/lib64/libarcsoft_tf_portrait_distortion_correction.so
+vendor/lib64/libarcsoft_tf_sr.so
+vendor/lib64/libarcsoft_turbo_fusion_raw_portrait_super_night.so
+vendor/lib64/libarcsoft_turbo_fusion_raw_super_night.so
+vendor/lib64/libarcsoft_turbo_hdr_raw.so
+vendor/lib64/libarcsoft_turbo_hdr_raw_portrait.so
+vendor/lib64/libarcsoft_turbo_motion_capture_raw.so
 
 # Camera (configs)
 vendor/etc/bstai_hdr
@@ -720,6 +715,12 @@ vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fuji_s5kjns_mipi_raw
 vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fuji_s5kjns_mipi_raw/mt6897/ISP_param.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fuji_s5kjns_mipi_raw/ISP_param.db;MAKE_COPY_RULE_ONLY
 vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fuji_s5kjns_uw_mipi_raw/mt6897/ISP_mapping.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fuji_s5kjns_uw_mipi_raw/ISP_mapping.db;MAKE_COPY_RULE_ONLY
 vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fuji_s5kjns_uw_mipi_raw/mt6897/ISP_param.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fuji_s5kjns_uw_mipi_raw/ISP_param.db;MAKE_COPY_RULE_ONLY
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_imx917_mipi_raw/mt6897/ISP_mapping.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_imx917_mipi_raw/ISP_mapping.db;MAKE_COPY_RULE_ONLY
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_imx917_mipi_raw/mt6897/ISP_param.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_imx917_mipi_raw/ISP_param.db;MAKE_COPY_RULE_ONLY
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_mipi_raw/mt6897/ISP_mapping.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_mipi_raw/ISP_mapping.db;MAKE_COPY_RULE_ONLY
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_mipi_raw/mt6897/ISP_param.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_mipi_raw/ISP_param.db;MAKE_COPY_RULE_ONLY
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_uw_mipi_raw/mt6897/ISP_mapping.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_uw_mipi_raw/ISP_mapping.db;MAKE_COPY_RULE_ONLY
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_uw_mipi_raw/mt6897/ISP_param.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mot_fujilt_s5kjns_uw_mipi_raw/ISP_param.db;MAKE_COPY_RULE_ONLY
 vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/mt6897/ISP_info.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ISP_info.db;MAKE_COPY_RULE_ONLY
 vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov48b_mipi_raw/mt6897/ISP_mapping.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov48b_mipi_raw/ISP_mapping.db;MAKE_COPY_RULE_ONLY
 vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov48b_mipi_raw/mt6897/ISP_param.db;SYMLINK=vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov48b_mipi_raw/ISP_param.db;MAKE_COPY_RULE_ONLY
@@ -783,7 +784,7 @@ vendor/framework/com.motorola.camera.extensions.jar
 
 # Camera - Motorola (Permissions)
 product/etc/permissions/com.motorola.camera5.adobe_scan.xml:vendor/etc/permissions/com.motorola.camera5.adobe_scan.xml
-product/etc/permissions/com.motorola.camera5.fuji.xml:vendor/etc/permissions/com.motorola.camera5.fuji.xml
+product/etc/permissions/com.motorola.camera5.fujilt.xml:vendor/etc/permissions/com.motorola.camera5.fujilt.xml
 product/etc/permissions/com.motorola.camera5.lens.xml:vendor/etc/permissions/com.motorola.camera5.lens.xml
 product/etc/permissions/com.motorola.camera5.xml:vendor/etc/permissions/com.motorola.camera5.xml
 
@@ -825,7 +826,6 @@ vendor/bin/hw/android.hardware.biometrics.fingerprint-service.fpc
 vendor/bin/init.oem.fingerprint2.sh
 vendor/etc/init/android.hardware.biometrics.fingerprint-service-fpc2.rc
 vendor/etc/vintf/manifest/manifest_IMoto_AIDL_Fingerprint.xml
-vendor/framework/com.fingerprints.extension.jar
 vendor/lib64/hw/fingerprint.fpc.mt6897.so
 
 # GNSS (configs)
@@ -895,7 +895,7 @@ vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek
 vendor/bin/hw/android.hardware.weaver@1.0-service-thales
 vendor/bin/moto_eSE_tool
 vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc
-vendor/etc/init/android.hardware.secure_element_gto.rc:vendor/etc/init/android.hardware.secure_element_gto.fuji.rc
+vendor/etc/init/android.hardware.secure_element_gto.rc:vendor/etc/init/android.hardware.secure_element_gto.fujilt.rc
 vendor/etc/init/android.hardware.weaver@1.0-service-thales.rc
 vendor/lib64/android.hardware.secure_element.thales.libse.so
 vendor/lib64/ese_weaver.so

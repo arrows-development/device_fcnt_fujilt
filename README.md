@@ -1,7 +1,7 @@
-# Android Device tree for the arrows Alpha
+# Android Device tree for the arrows Alpha2
 
 ## Device picture
-![arrows Alpha](https://www.fcnt.com/product/arrows/f-51f-dcm/images/color/img-alpha-color_wh.png "arrows Alpha")
+![arrows Alpha2](https://network.mobile.rakuten.co.jp/assets/img/product/arrows-alpha2/pht-device-00.png "arrows Alpha2")
 
 ```
 #

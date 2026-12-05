@@ -5,8 +5,8 @@
 //
 
 prebuilt_etc {
-    name: "init.fuji.sku.rc",
-    src: "init.fuji.sku.rc",
+    name: "init.fujilt.sku.rc",
+    src: "init.fujilt.sku.rc",
     sub_dir: "init",
     vendor: true,
 }

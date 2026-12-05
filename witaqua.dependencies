@@ -4,8 +4,8 @@
     "target_path": "device/motorola/mt6897-common"
   },
   {
-    "repository": "device_fcnt_fuji-kernel",
-    "target_path": "device/fcnt/fuji-kernel"
+    "repository": "device_fcnt_fujilt-kernel",
+    "target_path": "device/fcnt/fujilt-kernel"
   },
   {
     "repository": "packages_apps_FCNTParts",

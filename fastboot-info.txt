@@ -1,4 +1,4 @@
-# fastboot-info for fuji
+# fastboot-info for fujilt
 version 1
 flash vendor_boot
 flash --apply-vbmeta vbmeta

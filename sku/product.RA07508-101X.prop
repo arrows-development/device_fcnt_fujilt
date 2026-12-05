@@ -1,0 +1,12 @@
+#
+# RA07508-101X variant specific props
+#
+
+ro.product.bootimage.model=F-51G
+ro.product.model=F-51G
+ro.product.odm.model=F-51G
+ro.product.product.model=F-51G
+ro.product.system.model=F-51G
+ro.product.system_ext.model=F-51G
+ro.product.vendor.model=F-51G
+ro.product.vendor_dlkm.model=F-51G

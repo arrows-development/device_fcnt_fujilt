@@ -20,7 +20,7 @@ from extract_utils.main import (
 namespace_imports = [
     'device/motorola/mt6897-common',
     'vendor/motorola/mt6897-common',
-    'device/fcnt/fuji',
+    'device/fcnt/fujilt',
     'hardware/mediatek/libmtkperf_client',
     'hardware/mediatek',
     'hardware/motorola',
@@ -87,7 +87,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'fuji',
+    'fujilt',
     'fcnt',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
